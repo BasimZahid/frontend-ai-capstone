@@ -19,6 +19,12 @@ This repository contains my AI Frontend Engineering Capstone project.
 - Learn Git workflows
 - Practice modern frontend engineering
 
+## Installation
+
+```bash
+npm install
+npm run dev
+```
 ## Author
 
 Basim Zahid
