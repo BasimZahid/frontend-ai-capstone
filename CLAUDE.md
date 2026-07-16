@@ -21,3 +21,7 @@ AI Frontend Engineering Capstone
 - Use Prettier
 - Use async/await
 - Write meaningful commit messages
+
+## Git
+
+Follow Conventional Commits.
