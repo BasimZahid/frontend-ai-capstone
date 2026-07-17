@@ -2,7 +2,7 @@
 
 ## Overview
 
-This repository contains my AI Frontend Engineering Capstone project.
+This capstone project is a responsive web application built with Next.js, TypeScript, and Tailwind CSS. It demonstrates modern frontend engineering practices, including component-based development, responsive design, Git version control, and AI-assisted workflows for planning, coding, and documentation.
 
 ## Tech Stack
 
@@ -11,7 +11,7 @@ This repository contains my AI Frontend Engineering Capstone project.
 - TypeScript
 - Tailwind CSS
 - Node.js
-- Html 
+- HTML
 
 ## Goals
 
@@ -25,6 +25,7 @@ This repository contains my AI Frontend Engineering Capstone project.
 npm install
 npm run dev
 ```
+
 ## Author
 
 Basim Zahid
