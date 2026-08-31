@@ -1,0 +1,25 @@
+---
+description: Project development rules
+alwaysApply: true
+---
+
+# Development Rules
+
+- Settings forms must keep validation logic explicit...
+
+---
+description: Project development rules
+alwaysApply: true
+---
+
+# Development Rules
+
+- Settings forms must keep validation logic explicit and provide visible feedback for invalid fields.
+
+- Every form input must have an associated accessible label and use appropriate ARIA attributes when validation errors are displayed.
+
+- Form submissions must provide clear success or failure feedback instead of silently completing.
+
+- New form features should be separated into reusable components instead of placing all form logic inside the page component.
+
+- Before declaring a feature complete, run the relevant tests and verify the implementation against the requested behavior.
